@@ -1,0 +1,60 @@
+RELATORIO OPERACIONAL - LOGISTICA BRASIL
+============================================================
+
+ENUNCIADO A - CENTRO DE DISTRIBUICAO
+Fonte de dados: C:\Users\guilh_bhuqvtz\OneDrive\Documentos\New project\dados\Check_point_1_dados_logistica_RA_final_par.csv
+Total de pedidos: 5
+Quantidade total expedida: 1000 itens
+Valor total expedido: R$6900.00
+Tempo medio estimado: 15.0 h
+Urgencia media: 2.20
+Ordem de saida:
+PED-001 -> SP | urgencia=alta | tempo=10h | modal=rodoviario
+PED-004 -> BA | urgencia=alta | tempo=12h | modal=ferroviario
+PED-005 -> PR | urgencia=media | tempo=18h | modal=rodoviario
+PED-002 -> RJ | urgencia=media | tempo=20h | modal=ferroviario
+PED-003 -> MG | urgencia=baixa | tempo=15h | modal=rodoviario
+
+Distribuicao de urgencia:
+Urgencia alta: 2 pedido(s)
+Urgencia baixa: 1 pedido(s)
+Urgencia media: 2 pedido(s)
+
+Ranking de cidades por valor expedido:
+PR: R$2500.00
+BA: R$2100.00
+RJ: R$1200.00
+MG: R$600.00
+SP: R$500.00
+
+ENUNCIADO B - FRETES E ENTREGAS
+Fonte de dados: C:\Users\guilh_bhuqvtz\OneDrive\Documentos\New project\dados\Check_point_1_dados_logistica_RA_final_impar.csv
+Total de cargas: 5
+Peso total transportado: 1000.0 kg
+Custo total estimado: R$7100.00
+Prazo medio: 4.60 dias
+Cargas pereciveis (recursao): 2
+Fila de embarque:
+FRT-001 -> SP/BA | frete=R$1000.00 | prazo=3d | criticidade=3
+FRT-003 -> MG/RJ | frete=R$1200.00 | prazo=4d | criticidade=4
+FRT-002 -> RJ/SP | frete=R$1500.00 | prazo=5d | criticidade=6
+FRT-005 -> PR/MG | frete=R$1600.00 | prazo=5d | criticidade=5
+FRT-004 -> BA/PR | frete=R$1800.00 | prazo=6d | criticidade=4
+
+Destinos mais vantajosos por custo medio:
+BA: R$1000.00
+RJ: R$1200.00
+SP: R$1500.00
+MG: R$1600.00
+PR: R$1800.00
+
+RESUMO DE EFICIENCIA (BIG O)
+fila_deque: O(1) para insercao/remocao nas extremidades
+dicionario_busca: O(1) medio para acesso por chave
+ordenacao: O(n log n) com sorted
+dataframe_agregacao: O(n) para consolidacoes simples
+recursao_pereciveis: O(n) para percorrer a lista de cargas
+
+OBSERVACAO
+Deque foi usado para modelar filas operacionais com insercao/remocao eficiente.
+DataFrames foram usados para consolidar indicadores, rankings e apoiar os graficos.
